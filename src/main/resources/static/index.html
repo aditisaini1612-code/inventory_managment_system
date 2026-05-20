@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Inventory Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>InventoryPro</h2>
+
+    <ul>
+
+        <li class="active">Dashboard</li>
+
+        <li>Products</li>
+
+        <li>Sales</li>
+
+        <li>Reports</li>
+
+        <li>GST</li>
+
+    </ul>
+
+</div>
+
+<div class="main-content">
+
+    <div class="topbar">
+
+        <h1>Inventory Dashboard</h1>
+
+        <div class="admin-box">
+            Shopkeeper Panel
+        </div>
+
+    </div>
+
+    <!-- CARDS -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Total Sales</h3>
+
+            <p>₹<span id="sales">0</span></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Profit</h3>
+
+            <p>₹<span id="profit">0</span></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Loss</h3>
+
+            <p>₹<span id="loss">0</span></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total GST</h3>
+
+            <p>₹<span id="gstTotal">0</span></p>
+
+        </div>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form-container">
+
+        <h2>Add Product</h2>
+
+        <div class="form-grid">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Product Name">
+
+            <input type="number"
+                   id="purchasePrice"
+                   placeholder="Purchase Price">
+
+            <input type="number"
+                   id="sellingPrice"
+                   placeholder="Selling Price">
+
+            <input type="number"
+                   id="quantity"
+                   placeholder="Quantity">
+
+            <input type="number"
+                   id="gst"
+                   placeholder="GST %">
+
+        </div>
+
+        <button class="add-btn"
+                onclick="addProduct()">
+
+            Add Product
+
+        </button>
+
+    </div>
+
+    <!-- TABLE -->
+
+    <div class="table-container">
+
+        <div class="table-header">
+
+            <h2>Inventory Products</h2>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Name</th>
+                <th>Purchase</th>
+                <th>Selling</th>
+                <th>Quantity</th>
+                <th>GST</th>
+                <th>Status</th>
+                <th>Actions</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="productTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
